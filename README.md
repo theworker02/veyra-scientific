@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/theworker02/veyra-scientific/actions/workflows/ci.yml"><img src="https://github.com/theworker02/veyra-scientific/actions/workflows/ci.yml/badge.svg" alt="Science CI" /></a>
   <a href="https://github.com/theworker02/veyra-scientific/releases"><img src="https://img.shields.io/github/v/release/theworker02/veyra-scientific?display_name=tag&label=release" alt="Latest release" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary%20(source--available)-10a37f.svg" alt="Proprietary License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-10a37f.svg" alt="MIT License" /></a>
   <a href="https://theworker02.github.io/veyra-scientific/"><img src="https://img.shields.io/badge/docs-GitHub%20Pages-10a37f.svg" alt="Documentation" /></a>
 </p>
 
@@ -273,14 +273,14 @@ Contributions are welcome when they improve computational correctness, reproduci
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
