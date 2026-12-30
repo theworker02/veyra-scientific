@@ -98,7 +98,7 @@ def test_plugin_is_directory_ready():
     assert "displayName" not in cursor
     assert (ROOT / "assets" / "logo.svg").is_file()
     assert (ROOT / "LICENSE").is_file()
-    assert "Proprietary License" in (ROOT / "LICENSE").read_text(encoding="utf-8")
+    assert "MIT License" in (ROOT / "LICENSE").read_text(encoding="utf-8")
     assert portable["$schema"].startswith("https://agent-plugins.org/")
     assert portable["license"] == "SEE LICENSE IN LICENSE"
     assert portable["version"] == VERSION
